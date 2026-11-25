@@ -1,4 +1,11 @@
-.venv
+#Virtual envs
+
+.venv/
+venv/
+env/
+.env/
+
+# Others
+
 *.txt
 __pycache__
-# test
